@@ -1,0 +1,30 @@
+{
+  "name": "motobond-inventory-system",
+  "version": "1.0.0",
+  "description": "Motobond Industries Inventory Management System (MERN)",
+  "main": "index.js",
+  "scripts": {
+    "postinstall": "npm install --prefix server && npm install --prefix client",
+    "client": "npm run dev --prefix client",
+    "server": "npm run dev --prefix server",
+    "dev": "concurrently \"npm run client\" \"npm run server\"",
+    "build": "npm run build --prefix client",
+    "seed": "npm run seed --prefix server",
+    "reconcile": "npm run reconcile --prefix server",
+    "test": "npm test --prefix server"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amirthadeivasagayam/Motobond-Inventory-System.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/amirthadeivasagayam/Motobond-Inventory-System/issues"
+  },
+  "homepage": "https://github.com/amirt/Motobond-Inventory-System#readme",
+  "devDependencies": {
+    "concurrently": "^10.0.7"
+  }
+}

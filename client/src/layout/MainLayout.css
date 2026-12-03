@@ -1,0 +1,16 @@
+/* Main layout styling */
+.main-layout {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+}
+.content {
+  flex: 1;
+  margin-left: 250px;
+  padding: var(--spacing-4);
+}
+@media (max-width: 768px) {
+  .content {
+    margin-left: 0;
+  }
+}

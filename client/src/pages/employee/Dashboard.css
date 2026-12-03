@@ -1,0 +1,12 @@
+/* Dashboard styling */
+.dashboard {
+  padding: var(--spacing-4);
+  background-color: var(--color-muted);
+}
+.dashboard h2 {
+  color: var(--color-primary);
+  margin-bottom: var(--spacing-3);
+}
+.dashboard p {
+  color: var(--color-text-muted);
+}

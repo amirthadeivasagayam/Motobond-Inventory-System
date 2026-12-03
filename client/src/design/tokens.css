@@ -1,0 +1,84 @@
+:root {
+  /* Warm Industrial Palette - Motobond Industries */
+  --color-primary: #493326;        /* Dark Brown: navigation, headers, sidebars, primary buttons */
+  --color-primary-hover: #38261C;  /* Darker Brown hover */
+  --color-primary-light: #F4C7AD;  /* Peach highlight */
+  --color-secondary: #FFF8F2;      /* Cream text/surface on dark brown */
+  --color-accent: #795548;         /* Mid-Brown: borders, secondary buttons, icons, table accents */
+  --color-accent-hover: #5D4037;   /* Darker Mid-Brown hover */
+  --color-accent-soft: #F4C7AD;    /* Peach highlight */
+
+  /* Surfaces & Borders */
+  --color-bg: #FFF8F2;             /* Cream main background (~55%) */
+  --color-surface: #FFF8F2;        /* Cream card/panel surface */
+  --color-muted: #F4C7AD;          /* Peach section/surface highlight (~25%) */
+  --color-peach: #F4C7AD;
+  --color-peach-soft: #FBE6D8;
+  --color-border: rgba(121, 85, 72, 0.42);
+  --color-border-strong: #795548;
+  --color-backdrop: rgba(43, 27, 18, 0.52);
+
+  /* Disabled (muted brown-grey) */
+  --color-disabled-bg: #E5DCD5;
+  --color-disabled-text: #6D5E55;
+
+  /* Typography Colors */
+  --color-text: #2B1B12;           /* Dark brown on light surfaces */
+  --color-text-muted: #5C4033;     /* >= 4.5:1 AA on both #FFF8F2 cream and #F4C7AD peach */
+
+  /* On-Primary Dark Brown Surface Ink */
+  --color-on-primary: #FFF8F2;
+  --color-on-primary-muted: rgba(255, 248, 242, 0.9);
+  --color-on-primary-subtle: rgba(255, 248, 242, 0.84);
+  --color-on-primary-border: rgba(255, 248, 242, 0.3);
+  --color-on-primary-hover: rgba(121, 85, 72, 0.55);
+
+  /* Semantic Status (kept clearly separate from brown theme) */
+  --color-success: #166534;
+  --color-success-bg: #DCFCE7;
+  --color-warning: #92400E;
+  --color-warning-bg: #FEF3C7;
+  --color-danger: #991B1B;
+  --color-danger-bg: #FEE2E2;
+  --color-info: #1E40AF;
+  --color-info-bg: #DBEAFE;
+
+  /* Typography */
+  --font-family: 'Times New Roman', Times, Georgia, serif;
+  --font-mono: 'Times New Roman', Times, Georgia, serif;
+
+  /* 8px Spacing Grid */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 32px;
+  --space-6: 40px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  /* Legacy spacing aliases */
+  --spacing-1: 4px;
+  --spacing-2: 8px;
+  --spacing-3: 12px;
+  --spacing-4: 16px;
+  --spacing-5: 24px;
+  --spacing-6: 32px;
+
+  /* Radius & Shadows */
+  --radius-sm: 3px;
+  --radius: 6px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-pill: 9999px;
+
+  --shadow-sm: 0 1px 2px rgba(43, 27, 18, 0.08);
+  --shadow-md: 0 4px 12px rgba(43, 27, 18, 0.1);
+  --shadow-lg: 0 12px 28px rgba(43, 27, 18, 0.16);
+
+  /* Controls & Focus */
+  --touch-target: 44px;
+  --focus-ring: 0 0 0 3px rgba(73, 51, 38, 0.32);
+  --header-height: 64px;
+  --sidebar-width: 256px;
+}
