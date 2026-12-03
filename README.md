@@ -4,6 +4,17 @@ Full-stack MERN roll-level tape inventory and conversion ledger application for 
 
 ---
 
+## Live Demo
+
+- **Website:** https://motobond-inventory-system-three.vercel.app
+- **Employee Portal:** https://motobond-inventory-system-three.vercel.app/employee
+- **Admin Portal:** https://motobond-inventory-system-three.vercel.app/admin
+- **API (Render):** https://motobond-inventory-system-9s92.onrender.com/api/health
+
+> Note: No login is required. The API runs on Render's free tier, so the first request after inactivity can take up to a minute.
+
+---
+
 ## Tech Stack
 
 - **Frontend:** React 19, Vite 8, React Router DOM 6, Recharts 3, Lucide React, React Helmet Async
@@ -167,6 +178,7 @@ npm run lint --prefix client
 
 ## Known Limitations
 
-- **No Authentication / RBAC:** Per project specification, `/employee` and `/admin` portals are separated by entry point with no login flow and free-text operator names (`performedBy`).
+- **No Authentication (by design):** Per project specification, `/employee` and `/admin` portals are separated by entry point with no login flow and free-text operator names (`performedBy`).
+- **Render Free Tier Cold Starts:** The hosted API spins down after inactivity, so the first request can take up to a minute to wake up.
+- **Manual Browser & Responsive Verification:** The Lighthouse score and automated multi-viewport browser tests were not run; responsive views and flows were checked manually instead.
 - **In-Memory Rate Limiter:** The enquiry rate limiter (`POST /api/enquiries`) stores IP hit windows in process memory and resets on server restart.
-- **MongoDB Atlas IP Whitelisting:** Connecting to Atlas requires the host machine's current IP to be present in the Atlas cluster IP Access List.
